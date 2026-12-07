@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BM GROCERIES | Wholesale Grocery</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f7f9f7;
+      color: #26332b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #174d32;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #b8e5c5;
+    }
+
+    .hero {
+      background: #e4f0e7;
+      text-align: center;
+      padding: 90px 20px;
+    }
+
+    .hero h1 {
+      color: #174d32;
+      font-size: 44px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #174d32;
+      color: white;
+      padding: 12px 28px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #267348;
+    }
+
+    section {
+      padding: 65px 8%;
+      text-align: center;
+    }
+
+    .section-title {
+      color: #174d32;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .about-text {
+      max-width: 800px;
+      margin: auto;
+      color: #555;
+      font-size: 17px;
+    }
+
+    .products {
+      background: #edf4ef;
+    }
+
+    .product-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .product-card {
+      background: white;
+      padding: 28px 20px;
+      border-radius: 10px;
+      border: 1px solid #dce8df;
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    }
+
+    .product-card h3 {
+      color: #174d32;
+      margin-bottom: 10px;
+    }
+
+    .product-card p {
+      color: #666;
+    }
+
+    .contact {
+      background: white;
+    }
+
+    .contact-details {
+      margin-top: 25px;
+      font-size: 17px;
+    }
+
+    footer {
+      background: #174d32;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      section {
+        padding: 50px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo">BM GROCERIES</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section class="hero" id="home">
+    <h1>Welcome to BM GROCERIES</h1>
+    <p>Your Trusted Wholesale Grocery Store</p>
+    <p>Quality Grocery Products at Competitive Wholesale Prices.</p>
+    <a href="#products" class="btn">Explore Products</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2 class="section-title">About Us</h2>
+    <p class="about-text">
+      BM GROCERIES is a wholesale grocery business located in
+      Asansol, West Bengal. We aim to provide quality grocery
+      products at competitive prices. Our focus is on reliable
+      service, product variety and customer satisfaction.
+    </p>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="products">
+    <h2 class="section-title">Our Products</h2>
+    <p>Explore our grocery product categories.</p>
+
+    <div class="product-container">
+
+      <div class="product-card">
+        <h3>Rice & Grains</h3>
+        <p>Different varieties of rice, wheat and other grains.</p>
+      </div>
+
+      <div class="product-card">
+        <h3>Spices & Masala</h3>
+        <p>Everyday spices and masala products.</p>
+      </div>
+
+      <div class="product-card">
+        <h3>Grocery Items</h3>
+        <p>Essential grocery products for daily requirements.</p>
+      </div>
+
+      <div class="product-card">
+        <h3>Packaged Foods</h3>
+        <p>Various packaged food and kitchen essentials.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2 class="section-title">Visit Our Store</h2>
+
+    <div class="contact-details">
+      <p><strong>Business Name:</strong> BM GROCERIES</p>
+      <p><strong>Address:</strong> Radha Nagar Road, Asansol,
+        West Bengal, India</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 BM GROCERIES. All Rights Reserved.</p>
+    <p>Wholesale Grocery Store | Asansol, West Bengal</p>
+  </footer>
+
+</body>
+</html>
